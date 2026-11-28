@@ -1,0 +1,4 @@
+# Reviewed 2026-11-28. Public Firebase web API key of the site this tool talks to; shipped in that site's own client JS. Not a secret.
+0191b1a82ec713401d5fb6da5b26b9dee039a245:auth.example.json:gcp-api-key:8
+0191b1a82ec713401d5fb6da5b26b9dee039a245:SETUP.md:gcp-api-key:12
+0191b1a82ec713401d5fb6da5b26b9dee039a245:SETUP.md:gcp-api-key:69
